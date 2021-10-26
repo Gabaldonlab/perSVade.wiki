@@ -1,4 +1,4 @@
-## Pipeline overview
+This is an overview of the main functions of the pipeline.
 
 <img src="https://github.com/Gabaldonlab/perSVade/blob/master/misc/perSVade_pipeline_cartoon.png" width="150%" height="150%">
 
