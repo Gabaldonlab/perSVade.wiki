@@ -1,7 +1,6 @@
 Welcome to the perSVade wiki! You can navigate through the side bar to access its content. 
 
 <br>
-<img src="https://github.com/Gabaldonlab/perSVade/blob/master/misc/thinking_emoji.jpeg" width="10%" height="10%">
 <img src="https://github.com/Gabaldonlab/perSVade/blob/master/misc/Yin_and_Yang_symbol.png" width="9%" height="9%">
 <br><br>
 
